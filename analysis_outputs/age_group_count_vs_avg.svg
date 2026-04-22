@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="720" viewBox="0 0 1300 720">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="650.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Age Group Count vs Average Amount</text>
+<line x1="90" y1="570" x2="1260" y2="570" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="80" x2="90" y2="570" stroke="#333" stroke-width="2"/>
+<text x="28" y="325.0" transform="rotate(-90 28 325.0)" text-anchor="middle" font-size="14" font-family="Arial">Value</text>
+<line x1="90" y1="570.0" x2="1260" y2="570.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="575.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="472.0" x2="1260" y2="472.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="477.0" text-anchor="end" font-size="11" font-family="Arial">17,486</text>
+<line x1="90" y1="374.0" x2="1260" y2="374.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="379.0" text-anchor="end" font-size="11" font-family="Arial">34,973</text>
+<line x1="90" y1="276.0" x2="1260" y2="276.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="281.0" text-anchor="end" font-size="11" font-family="Arial">52,459</text>
+<line x1="90" y1="178.0" x2="1260" y2="178.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="183.0" text-anchor="end" font-size="11" font-family="Arial">69,946</text>
+<line x1="90" y1="80.0" x2="1260" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="85.0" text-anchor="end" font-size="11" font-family="Arial">87,432</text>
+<rect x="114.0" y="220.59646353737764" width="97.2" height="349.40353646262236" fill="#ff7f0e" rx="3"/>
+<text x="162.6" y="214.59646353737764" text-anchor="middle" font-size="9" font-family="Arial">62,345</text>
+<rect x="217.2" y="563.3053172751395" width="97.2" height="6.6946827248604635" fill="#2ca02c" rx="3"/>
+<text x="265.8" y="557.3053172751395" text-anchor="middle" font-size="9" font-family="Arial">1,195</text>
+<text x="214.2" y="590" text-anchor="end" transform="rotate(-35 214.2 590)" font-size="11" font-family="Arial">18-25</text>
+<rect x="344.4" y="80.0" width="97.2" height="490.0" fill="#ff7f0e" rx="3"/>
+<text x="393.0" y="74.0" text-anchor="middle" font-size="9" font-family="Arial">87,432</text>
+<rect x="447.59999999999997" y="562.5669994967518" width="97.2" height="7.4330005032482385" fill="#2ca02c" rx="3"/>
+<text x="496.2" y="556.5669994967518" text-anchor="middle" font-size="9" font-family="Arial">1,326</text>
+<text x="444.59999999999997" y="590" text-anchor="end" transform="rotate(-35 444.59999999999997 590)" font-size="11" font-family="Arial">26-35</text>
+<rect x="574.8" y="217.63736389422638" width="97.2" height="352.3626361057736" fill="#ff7f0e" rx="3"/>
+<text x="623.4" y="211.63736389422638" text-anchor="middle" font-size="9" font-family="Arial">62,873</text>
+<rect x="678.0" y="562.0191737578918" width="97.2" height="7.980826242108153" fill="#2ca02c" rx="3"/>
+<text x="726.6" y="556.0191737578918" text-anchor="middle" font-size="9" font-family="Arial">1,424</text>
+<text x="675.0" y="590" text-anchor="end" transform="rotate(-35 675.0 590)" font-size="11" font-family="Arial">36-45</text>
+<rect x="805.2" y="430.7822078872724" width="97.2" height="139.2177921127276" fill="#ff7f0e" rx="3"/>
+<text x="853.8000000000001" y="424.7822078872724" text-anchor="middle" font-size="9" font-family="Arial">24,841</text>
+<rect x="908.4000000000001" y="562.52866570592" width="97.2" height="7.471334294079972" fill="#2ca02c" rx="3"/>
+<text x="957.0000000000001" y="556.52866570592" text-anchor="middle" font-size="9" font-family="Arial">1,333</text>
+<text x="905.4000000000001" y="590" text-anchor="end" transform="rotate(-35 905.4000000000001 590)" font-size="11" font-family="Arial">46-55</text>
+<rect x="1035.6" y="499.89511849208526" width="97.2" height="70.10488150791473" fill="#ff7f0e" rx="3"/>
+<text x="1084.1999999999998" y="493.89511849208526" text-anchor="middle" font-size="9" font-family="Arial">12,509</text>
+<rect x="1138.8" y="563.3444356757251" width="97.2" height="6.655564324274865" fill="#2ca02c" rx="3"/>
+<text x="1187.3999999999999" y="557.3444356757251" text-anchor="middle" font-size="9" font-family="Arial">1,188</text>
+<text x="1135.8" y="590" text-anchor="end" transform="rotate(-35 1135.8 590)" font-size="11" font-family="Arial">56+</text>
+<rect x="1080" y="30" width="14" height="14" fill="#ff7f0e"/>
+<text x="1100" y="41" font-size="12" font-family="Arial">Txn Count</text>
+<rect x="1080" y="52" width="14" height="14" fill="#2ca02c"/>
+<text x="1100" y="63" font-size="12" font-family="Arial">Avg Amount</text>
+</svg>

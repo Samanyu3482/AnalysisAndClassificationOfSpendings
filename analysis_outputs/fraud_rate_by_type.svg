@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Fraud Rate by Transaction Type</text>
+<line x1="90" y1="560" x2="1160" y2="560" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="560" stroke="#333" stroke-width="2"/>
+<text x="28" y="315.0" transform="rotate(-90 28 315.0)" text-anchor="middle" font-size="14" font-family="Arial">Fraud Rate (%)</text>
+<line x1="90" y1="560.0" x2="1160" y2="560.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="565.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="462.0" x2="1160" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="467.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="364.0" x2="1160" y2="364.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="369.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="266.0" x2="1160" y2="266.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="271.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="168.0" x2="1160" y2="168.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="173.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="70.0" x2="1160" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="75.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<rect x="102.0" y="70.0" width="252.5" height="490.0" fill="#d62728" rx="4"/>
+<text x="228.25" y="62.0" text-anchor="middle" font-size="10" font-family="Arial">0.24%</text>
+<text x="228.25" y="580" text-anchor="end" transform="rotate(-35 228.25 580)" font-size="11" font-family="Arial">Recharge</text>
+<rect x="366.5" y="137.65690376569034" width="252.5" height="422.34309623430966" fill="#d62728" rx="4"/>
+<text x="492.75" y="129.65690376569034" text-anchor="middle" font-size="10" font-family="Arial">0.21%</text>
+<text x="492.75" y="580" text-anchor="end" transform="rotate(-35 492.75 580)" font-size="11" font-family="Arial">Bill Payment</text>
+<rect x="631.0" y="168.41004184100416" width="252.5" height="391.58995815899584" fill="#d62728" rx="4"/>
+<text x="757.25" y="160.41004184100416" text-anchor="middle" font-size="10" font-family="Arial">0.19%</text>
+<text x="757.25" y="580" text-anchor="end" transform="rotate(-35 757.25 580)" font-size="11" font-family="Arial">P2M</text>
+<rect x="895.5" y="184.81171548117152" width="252.5" height="375.1882845188285" fill="#d62728" rx="4"/>
+<text x="1021.75" y="176.81171548117152" text-anchor="middle" font-size="10" font-family="Arial">0.18%</text>
+<text x="1021.75" y="580" text-anchor="end" transform="rotate(-35 1021.75 580)" font-size="11" font-family="Arial">P2P</text>
+</svg>

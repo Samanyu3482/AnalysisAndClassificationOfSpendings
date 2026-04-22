@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Fraud Rate by Merchant Category</text>
+<line x1="90" y1="560" x2="1160" y2="560" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="560" stroke="#333" stroke-width="2"/>
+<text x="28" y="315.0" transform="rotate(-90 28 315.0)" text-anchor="middle" font-size="14" font-family="Arial">Fraud Rate (%)</text>
+<line x1="90" y1="560.0" x2="1160" y2="560.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="565.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="462.0" x2="1160" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="467.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="364.0" x2="1160" y2="364.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="369.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="266.0" x2="1160" y2="266.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="271.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="168.0" x2="1160" y2="168.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="173.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="70.0" x2="1160" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="75.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<rect x="102.0" y="70.0" width="93.8" height="490.0" fill="#8c564b" rx="4"/>
+<text x="148.9" y="62.0" text-anchor="middle" font-size="10" font-family="Arial">0.21%</text>
+<text x="148.9" y="580" text-anchor="end" transform="rotate(-35 148.9 580)" font-size="11" font-family="Arial">Transport</text>
+<rect x="207.8" y="76.86915887850472" width="93.8" height="483.1308411214953" fill="#8c564b" rx="4"/>
+<text x="254.70000000000002" y="68.86915887850472" text-anchor="middle" font-size="10" font-family="Arial">0.21%</text>
+<text x="254.70000000000002" y="580" text-anchor="end" transform="rotate(-35 254.70000000000002 580)" font-size="11" font-family="Arial">Education</text>
+<rect x="313.6" y="83.73831775700933" width="93.8" height="476.2616822429907" fill="#8c564b" rx="4"/>
+<text x="360.5" y="75.73831775700933" text-anchor="middle" font-size="10" font-family="Arial">0.21%</text>
+<text x="360.5" y="580" text-anchor="end" transform="rotate(-35 360.5 580)" font-size="11" font-family="Arial">Shopping</text>
+<rect x="419.4" y="99.76635514018687" width="93.8" height="460.2336448598131" fill="#8c564b" rx="4"/>
+<text x="466.29999999999995" y="91.76635514018687" text-anchor="middle" font-size="10" font-family="Arial">0.20%</text>
+<text x="466.29999999999995" y="580" text-anchor="end" transform="rotate(-35 466.29999999999995 580)" font-size="11" font-family="Arial">Other</text>
+<rect x="525.2" y="104.34579439252332" width="93.8" height="455.6542056074767" fill="#8c564b" rx="4"/>
+<text x="572.1" y="96.34579439252332" text-anchor="middle" font-size="10" font-family="Arial">0.20%</text>
+<text x="572.1" y="580" text-anchor="end" transform="rotate(-35 572.1 580)" font-size="11" font-family="Arial">Entertainment</text>
+<rect x="631.0" y="113.50467289719626" width="93.8" height="446.49532710280374" fill="#8c564b" rx="4"/>
+<text x="677.9" y="105.50467289719626" text-anchor="middle" font-size="10" font-family="Arial">0.20%</text>
+<text x="677.9" y="580" text-anchor="end" transform="rotate(-35 677.9 580)" font-size="11" font-family="Arial">Food</text>
+<rect x="736.8" y="120.37383177570092" width="93.8" height="439.6261682242991" fill="#8c564b" rx="4"/>
+<text x="783.6999999999999" y="112.37383177570092" text-anchor="middle" font-size="10" font-family="Arial">0.19%</text>
+<text x="783.6999999999999" y="580" text-anchor="end" transform="rotate(-35 783.6999999999999 580)" font-size="11" font-family="Arial">Fuel</text>
+<rect x="842.6" y="129.53271028037386" width="93.8" height="430.46728971962614" fill="#8c564b" rx="4"/>
+<text x="889.5" y="121.53271028037386" text-anchor="middle" font-size="10" font-family="Arial">0.19%</text>
+<text x="889.5" y="580" text-anchor="end" transform="rotate(-35 889.5 580)" font-size="11" font-family="Arial">Grocery</text>
+<rect x="948.4" y="179.90654205607473" width="93.8" height="380.0934579439253" fill="#8c564b" rx="4"/>
+<text x="995.3" y="171.90654205607473" text-anchor="middle" font-size="10" font-family="Arial">0.17%</text>
+<text x="995.3" y="580" text-anchor="end" transform="rotate(-35 995.3 580)" font-size="11" font-family="Arial">Healthcare</text>
+<rect x="1054.1999999999998" y="221.12149532710282" width="93.8" height="338.8785046728972" fill="#8c564b" rx="4"/>
+<text x="1101.1" y="213.12149532710282" text-anchor="middle" font-size="10" font-family="Arial">0.15%</text>
+<text x="1101.1" y="580" text-anchor="end" transform="rotate(-35 1101.1 580)" font-size="11" font-family="Arial">Utilities</text>
+</svg>

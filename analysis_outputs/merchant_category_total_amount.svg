@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Merchant Category by Total Amount</text>
+<line x1="90" y1="560" x2="1160" y2="560" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="560" stroke="#333" stroke-width="2"/>
+<text x="28" y="315.0" transform="rotate(-90 28 315.0)" text-anchor="middle" font-size="14" font-family="Arial">Total Amount (INR)</text>
+<line x1="90" y1="560.0" x2="1160" y2="560.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="565.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="462.0" x2="1160" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="467.0" text-anchor="end" font-size="11" font-family="Arial">15,372,641</text>
+<line x1="90" y1="364.0" x2="1160" y2="364.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="369.0" text-anchor="end" font-size="11" font-family="Arial">30,745,283</text>
+<line x1="90" y1="266.0" x2="1160" y2="266.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="271.0" text-anchor="end" font-size="11" font-family="Arial">46,117,924</text>
+<line x1="90" y1="168.0" x2="1160" y2="168.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="173.0" text-anchor="end" font-size="11" font-family="Arial">61,490,566</text>
+<line x1="90" y1="70.0" x2="1160" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="75.0" text-anchor="end" font-size="11" font-family="Arial">76,863,207</text>
+<rect x="102.0" y="188.4806647476991" width="93.8" height="371.5193352523009" fill="#d62728" rx="4"/>
+<text x="148.9" y="180.4806647476991" text-anchor="middle" font-size="10" font-family="Arial">58,277,893</text>
+<text x="148.9" y="580" text-anchor="end" transform="rotate(-35 148.9 580)" font-size="11" font-family="Arial">Grocery</text>
+<rect x="207.8" y="433.01457536113475" width="93.8" height="126.98542463886525" fill="#d62728" rx="4"/>
+<text x="254.70000000000002" y="425.01457536113475" text-anchor="middle" font-size="10" font-family="Arial">19,919,402</text>
+<text x="254.70000000000002" y="580" text-anchor="end" transform="rotate(-35 254.70000000000002 580)" font-size="11" font-family="Arial">Food</text>
+<rect x="313.6" y="70.0" width="93.8" height="490.0" fill="#d62728" rx="4"/>
+<text x="360.5" y="62.0" text-anchor="middle" font-size="10" font-family="Arial">76,863,207</text>
+<text x="360.5" y="580" text-anchor="end" transform="rotate(-35 360.5 580)" font-size="11" font-family="Arial">Shopping</text>
+<rect x="419.4" y="311.4875777951862" width="93.8" height="248.51242220481382" fill="#d62728" rx="4"/>
+<text x="466.29999999999995" y="303.4875777951862" text-anchor="middle" font-size="10" font-family="Arial">38,982,575</text>
+<text x="466.29999999999995" y="580" text-anchor="end" transform="rotate(-35 466.29999999999995 580)" font-size="11" font-family="Arial">Fuel</text>
+<rect x="525.2" y="425.65756994760835" width="93.8" height="134.34243005239165" fill="#d62728" rx="4"/>
+<text x="572.1" y="417.65756994760835" text-anchor="middle" font-size="10" font-family="Arial">21,073,449</text>
+<text x="572.1" y="580" text-anchor="end" transform="rotate(-35 572.1 580)" font-size="11" font-family="Arial">Other</text>
+<rect x="631.0" y="223.7686978114249" width="93.8" height="336.2313021885751" fill="#d62728" rx="4"/>
+<text x="677.9" y="215.7686978114249" text-anchor="middle" font-size="10" font-family="Arial">52,742,482</text>
+<text x="677.9" y="580" text-anchor="end" transform="rotate(-35 677.9 580)" font-size="11" font-family="Arial">Utilities</text>
+<rect x="736.8" y="520.5235852310976" width="93.8" height="39.476414768902366" fill="#d62728" rx="4"/>
+<text x="783.6999999999999" y="512.5235852310976" text-anchor="middle" font-size="10" font-family="Arial">6,192,416</text>
+<text x="783.6999999999999" y="580" text-anchor="end" transform="rotate(-35 783.6999999999999 580)" font-size="11" font-family="Arial">Transport</text>
+<rect x="842.6" y="507.02993332037266" width="93.8" height="52.97006667962736" fill="#d62728" rx="4"/>
+<text x="889.5" y="499.02993332037266" text-anchor="middle" font-size="10" font-family="Arial">8,309,080</text>
+<text x="889.5" y="580" text-anchor="end" transform="rotate(-35 889.5 580)" font-size="11" font-family="Arial">Entertainment</text>
+<rect x="948.4" y="516.1774997236324" width="93.8" height="43.822500276367606" fill="#d62728" rx="4"/>
+<text x="995.3" y="508.1774997236324" text-anchor="middle" font-size="10" font-family="Arial">6,874,159</text>
+<text x="995.3" y="580" text-anchor="end" transform="rotate(-35 995.3 580)" font-size="11" font-family="Arial">Healthcare</text>
+<rect x="1054.1999999999998" y="313.2612770112494" width="93.8" height="246.73872298875065" fill="#d62728" rx="4"/>
+<text x="1101.1" y="305.2612770112494" text-anchor="middle" font-size="10" font-family="Arial">38,704,346</text>
+<text x="1101.1" y="580" text-anchor="end" transform="rotate(-35 1101.1 580)" font-size="11" font-family="Arial">Education</text>
+</svg>

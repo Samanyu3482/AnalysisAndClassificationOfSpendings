@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Top States by Transaction Count</text>
+<line x1="90" y1="560" x2="1160" y2="560" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="560" stroke="#333" stroke-width="2"/>
+<text x="28" y="315.0" transform="rotate(-90 28 315.0)" text-anchor="middle" font-size="14" font-family="Arial">Transaction Count</text>
+<line x1="90" y1="560.0" x2="1160" y2="560.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="565.0" text-anchor="end" font-size="11" font-family="Arial">0</text>
+<line x1="90" y1="462.0" x2="1160" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="467.0" text-anchor="end" font-size="11" font-family="Arial">7,485</text>
+<line x1="90" y1="364.0" x2="1160" y2="364.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="369.0" text-anchor="end" font-size="11" font-family="Arial">14,971</text>
+<line x1="90" y1="266.0" x2="1160" y2="266.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="271.0" text-anchor="end" font-size="11" font-family="Arial">22,456</text>
+<line x1="90" y1="168.0" x2="1160" y2="168.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="173.0" text-anchor="end" font-size="11" font-family="Arial">29,942</text>
+<line x1="90" y1="70.0" x2="1160" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="75.0" text-anchor="end" font-size="11" font-family="Arial">37,427</text>
+<rect x="102.0" y="70.0" width="93.8" height="490.0" fill="#bcbd22" rx="4"/>
+<text x="148.9" y="62.0" text-anchor="middle" font-size="10" font-family="Arial">37,427</text>
+<text x="148.9" y="580" text-anchor="end" transform="rotate(-35 148.9 580)" font-size="11" font-family="Arial">Maharashtra</text>
+<rect x="207.8" y="165.59889919042405" width="93.8" height="394.40110080957595" fill="#bcbd22" rx="4"/>
+<text x="254.70000000000002" y="157.59889919042405" text-anchor="middle" font-size="10" font-family="Arial">30,125</text>
+<text x="254.70000000000002" y="580" text-anchor="end" transform="rotate(-35 254.70000000000002 580)" font-size="11" font-family="Arial">Uttar Pradesh</text>
+<rect x="313.6" y="170.42990354556866" width="93.8" height="389.57009645443134" fill="#bcbd22" rx="4"/>
+<text x="360.5" y="162.42990354556866" text-anchor="middle" font-size="10" font-family="Arial">29,756</text>
+<text x="360.5" y="580" text-anchor="end" transform="rotate(-35 360.5 580)" font-size="11" font-family="Arial">Karnataka</text>
+<rect x="419.4" y="227.8913618510701" width="93.8" height="332.1086381489299" fill="#bcbd22" rx="4"/>
+<text x="466.29999999999995" y="219.8913618510701" text-anchor="middle" font-size="10" font-family="Arial">25,367</text>
+<text x="466.29999999999995" y="580" text-anchor="end" transform="rotate(-35 466.29999999999995 580)" font-size="11" font-family="Arial">Tamil Nadu</text>
+<rect x="525.2" y="234.39816175488284" width="93.8" height="325.60183824511716" fill="#bcbd22" rx="4"/>
+<text x="572.1" y="226.39816175488284" text-anchor="middle" font-size="10" font-family="Arial">24,870</text>
+<text x="572.1" y="580" text-anchor="end" transform="rotate(-35 572.1 580)" font-size="11" font-family="Arial">Delhi</text>
+<rect x="631.0" y="266.27755363774816" width="93.8" height="293.72244636225184" fill="#bcbd22" rx="4"/>
+<text x="677.9" y="258.27755363774816" text-anchor="middle" font-size="10" font-family="Arial">22,435</text>
+<text x="677.9" y="580" text-anchor="end" transform="rotate(-35 677.9 580)" font-size="11" font-family="Arial">Telangana</text>
+<rect x="736.8" y="297.3583242044514" width="93.8" height="262.6416757955486" fill="#bcbd22" rx="4"/>
+<text x="783.6999999999999" y="289.3583242044514" text-anchor="middle" font-size="10" font-family="Arial">20,061</text>
+<text x="783.6999999999999" y="580" text-anchor="end" transform="rotate(-35 783.6999999999999 580)" font-size="11" font-family="Arial">Gujarat</text>
+<rect x="842.6" y="298.07839260426965" width="93.8" height="261.92160739573035" fill="#bcbd22" rx="4"/>
+<text x="889.5" y="290.07839260426965" text-anchor="middle" font-size="10" font-family="Arial">20,006</text>
+<text x="889.5" y="580" text-anchor="end" transform="rotate(-35 889.5 580)" font-size="11" font-family="Arial">Andhra Pradesh</text>
+<rect x="948.4" y="298.4056964223689" width="93.8" height="261.5943035776311" fill="#bcbd22" rx="4"/>
+<text x="995.3" y="290.4056964223689" text-anchor="middle" font-size="10" font-family="Arial">19,981</text>
+<text x="995.3" y="580" text-anchor="end" transform="rotate(-35 995.3 580)" font-size="11" font-family="Arial">Rajasthan</text>
+<rect x="1054.1999999999998" y="298.5235257968846" width="93.8" height="261.4764742031154" fill="#bcbd22" rx="4"/>
+<text x="1101.1" y="290.5235257968846" text-anchor="middle" font-size="10" font-family="Arial">19,972</text>
+<text x="1101.1" y="580" text-anchor="end" transform="rotate(-35 1101.1 580)" font-size="11" font-family="Arial">West Bengal</text>
+</svg>

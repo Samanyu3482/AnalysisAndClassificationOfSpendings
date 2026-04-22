@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="30" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">Hourly Transaction Count</text>
+<line x1="90" y1="580" x2="1160" y2="580" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="580" stroke="#333" stroke-width="2"/>
+<text x="28" y="325.0" transform="rotate(-90 28 325.0)" text-anchor="middle" font-size="14" font-family="Arial">Transaction Count</text>
+<text x="90.0" y="605" text-anchor="middle" font-size="11" font-family="Arial">0</text>
+<text x="136.52173913043478" y="605" text-anchor="middle" font-size="11" font-family="Arial">1</text>
+<text x="183.04347826086956" y="605" text-anchor="middle" font-size="11" font-family="Arial">2</text>
+<text x="229.56521739130434" y="605" text-anchor="middle" font-size="11" font-family="Arial">3</text>
+<text x="276.0869565217391" y="605" text-anchor="middle" font-size="11" font-family="Arial">4</text>
+<text x="322.6086956521739" y="605" text-anchor="middle" font-size="11" font-family="Arial">5</text>
+<text x="369.1304347826087" y="605" text-anchor="middle" font-size="11" font-family="Arial">6</text>
+<text x="415.6521739130435" y="605" text-anchor="middle" font-size="11" font-family="Arial">7</text>
+<text x="462.17391304347825" y="605" text-anchor="middle" font-size="11" font-family="Arial">8</text>
+<text x="508.69565217391306" y="605" text-anchor="middle" font-size="11" font-family="Arial">9</text>
+<text x="555.2173913043478" y="605" text-anchor="middle" font-size="11" font-family="Arial">10</text>
+<text x="601.7391304347826" y="605" text-anchor="middle" font-size="11" font-family="Arial">11</text>
+<text x="648.2608695652174" y="605" text-anchor="middle" font-size="11" font-family="Arial">12</text>
+<text x="694.7826086956521" y="605" text-anchor="middle" font-size="11" font-family="Arial">13</text>
+<text x="741.304347826087" y="605" text-anchor="middle" font-size="11" font-family="Arial">14</text>
+<text x="787.8260869565217" y="605" text-anchor="middle" font-size="11" font-family="Arial">15</text>
+<text x="834.3478260869565" y="605" text-anchor="middle" font-size="11" font-family="Arial">16</text>
+<text x="880.8695652173913" y="605" text-anchor="middle" font-size="11" font-family="Arial">17</text>
+<text x="927.3913043478261" y="605" text-anchor="middle" font-size="11" font-family="Arial">18</text>
+<text x="973.9130434782609" y="605" text-anchor="middle" font-size="11" font-family="Arial">19</text>
+<text x="1020.4347826086956" y="605" text-anchor="middle" font-size="11" font-family="Arial">20</text>
+<text x="1066.9565217391305" y="605" text-anchor="middle" font-size="11" font-family="Arial">21</text>
+<text x="1113.4782608695652" y="605" text-anchor="middle" font-size="11" font-family="Arial">22</text>
+<text x="1160.0" y="605" text-anchor="middle" font-size="11" font-family="Arial">23</text>
+<line x1="90" y1="580.0" x2="1160" y2="580.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="585.0" text-anchor="end" font-size="11" font-family="Arial">1,247</text>
+<line x1="90" y1="478.0" x2="1160" y2="478.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="483.0" text-anchor="end" font-size="11" font-family="Arial">5,244</text>
+<line x1="90" y1="376.0" x2="1160" y2="376.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="381.0" text-anchor="end" font-size="11" font-family="Arial">9,241</text>
+<line x1="90" y1="274.0" x2="1160" y2="274.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="279.0" text-anchor="end" font-size="11" font-family="Arial">13,238</text>
+<line x1="90" y1="172.0" x2="1160" y2="172.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="177.0" text-anchor="end" font-size="11" font-family="Arial">17,235</text>
+<line x1="90" y1="70.0" x2="1160" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="75.0" text-anchor="end" font-size="11" font-family="Arial">21,232</text>
+<polyline points="90.0,525.3635226419815 136.52173913043478,554.5574180635476 183.04347826086956,568.822616962722 229.56521739130434,578.2902176632474 276.0869565217391,580.0 322.6086956521739,567.3680260195147 369.1304347826087,522.4798598949212 415.6521739130435,468.1496122091569 462.17391304347825,398.76307230422816 508.69565217391306,345.1473605203903 555.2173913043478,257.00425318989244 601.7391304347826,195.14585939454588 648.2608695652174,164.82912184138104 694.7826086956521,228.0655491618714 741.304347826087,319.06680010007506 787.8260869565217,289.6687515636728 834.3478260869565,254.75856892669503 880.8695652173913,143.80135101325993 927.3913043478261,99.8063547660746 973.9130434782609,70.0 1020.4347826086956,139.56517388041033 1066.9565217391305,197.0597948461346 1113.4782608695652,372.8611458593945 1160.0,463.3775331498624" fill="none" stroke="#8c564b" stroke-width="3"/>
+<circle cx="90.0" cy="525.3635226419815" r="5" fill="#8c564b"/>
+<text x="90.0" y="515.3635226419815" text-anchor="middle" font-size="10" font-family="Arial">3,388</text>
+<circle cx="136.52173913043478" cy="554.5574180635476" r="5" fill="#8c564b"/>
+<text x="136.52173913043478" y="544.5574180635476" text-anchor="middle" font-size="10" font-family="Arial">2,244</text>
+<circle cx="183.04347826086956" cy="568.822616962722" r="5" fill="#8c564b"/>
+<text x="183.04347826086956" y="558.822616962722" text-anchor="middle" font-size="10" font-family="Arial">1,685</text>
+<circle cx="229.56521739130434" cy="578.2902176632474" r="5" fill="#8c564b"/>
+<text x="229.56521739130434" y="568.2902176632474" text-anchor="middle" font-size="10" font-family="Arial">1,314</text>
+<circle cx="276.0869565217391" cy="580.0" r="5" fill="#8c564b"/>
+<text x="276.0869565217391" y="570.0" text-anchor="middle" font-size="10" font-family="Arial">1,247</text>
+<circle cx="322.6086956521739" cy="567.3680260195147" r="5" fill="#8c564b"/>
+<text x="322.6086956521739" y="557.3680260195147" text-anchor="middle" font-size="10" font-family="Arial">1,742</text>
+<circle cx="369.1304347826087" cy="522.4798598949212" r="5" fill="#8c564b"/>
+<text x="369.1304347826087" y="512.4798598949212" text-anchor="middle" font-size="10" font-family="Arial">3,501</text>
+<circle cx="415.6521739130435" cy="468.1496122091569" r="5" fill="#8c564b"/>
+<text x="415.6521739130435" y="458.1496122091569" text-anchor="middle" font-size="10" font-family="Arial">5,630</text>
+<circle cx="462.17391304347825" cy="398.76307230422816" r="5" fill="#8c564b"/>
+<text x="462.17391304347825" y="388.76307230422816" text-anchor="middle" font-size="10" font-family="Arial">8,349</text>
+<circle cx="508.69565217391306" cy="345.1473605203903" r="5" fill="#8c564b"/>
+<text x="508.69565217391306" y="335.1473605203903" text-anchor="middle" font-size="10" font-family="Arial">10,450</text>
+<circle cx="555.2173913043478" cy="257.00425318989244" r="5" fill="#8c564b"/>
+<text x="555.2173913043478" y="247.00425318989244" text-anchor="middle" font-size="10" font-family="Arial">13,904</text>
+<circle cx="601.7391304347826" cy="195.14585939454588" r="5" fill="#8c564b"/>
+<text x="601.7391304347826" y="185.14585939454588" text-anchor="middle" font-size="10" font-family="Arial">16,328</text>
+<circle cx="648.2608695652174" cy="164.82912184138104" r="5" fill="#8c564b"/>
+<text x="648.2608695652174" y="154.82912184138104" text-anchor="middle" font-size="10" font-family="Arial">17,516</text>
+<circle cx="694.7826086956521" cy="228.0655491618714" r="5" fill="#8c564b"/>
+<text x="694.7826086956521" y="218.0655491618714" text-anchor="middle" font-size="10" font-family="Arial">15,038</text>
+<circle cx="741.304347826087" cy="319.06680010007506" r="5" fill="#8c564b"/>
+<text x="741.304347826087" y="309.06680010007506" text-anchor="middle" font-size="10" font-family="Arial">11,472</text>
+<circle cx="787.8260869565217" cy="289.6687515636728" r="5" fill="#8c564b"/>
+<text x="787.8260869565217" y="279.6687515636728" text-anchor="middle" font-size="10" font-family="Arial">12,624</text>
+<circle cx="834.3478260869565" cy="254.75856892669503" r="5" fill="#8c564b"/>
+<text x="834.3478260869565" y="244.75856892669503" text-anchor="middle" font-size="10" font-family="Arial">13,992</text>
+<circle cx="880.8695652173913" cy="143.80135101325993" r="5" fill="#8c564b"/>
+<text x="880.8695652173913" y="133.80135101325993" text-anchor="middle" font-size="10" font-family="Arial">18,340</text>
+<circle cx="927.3913043478261" cy="99.8063547660746" r="5" fill="#8c564b"/>
+<text x="927.3913043478261" y="89.8063547660746" text-anchor="middle" font-size="10" font-family="Arial">20,064</text>
+<circle cx="973.9130434782609" cy="70.0" r="5" fill="#8c564b"/>
+<text x="973.9130434782609" y="60.0" text-anchor="middle" font-size="10" font-family="Arial">21,232</text>
+<circle cx="1020.4347826086956" cy="139.56517388041033" r="5" fill="#8c564b"/>
+<text x="1020.4347826086956" y="129.56517388041033" text-anchor="middle" font-size="10" font-family="Arial">18,506</text>
+<circle cx="1066.9565217391305" cy="197.0597948461346" r="5" fill="#8c564b"/>
+<text x="1066.9565217391305" y="187.0597948461346" text-anchor="middle" font-size="10" font-family="Arial">16,253</text>
+<circle cx="1113.4782608695652" cy="372.8611458593945" r="5" fill="#8c564b"/>
+<text x="1113.4782608695652" y="362.8611458593945" text-anchor="middle" font-size="10" font-family="Arial">9,364</text>
+<circle cx="1160.0" cy="463.3775331498624" r="5" fill="#8c564b"/>
+<text x="1160.0" y="453.3775331498624" text-anchor="middle" font-size="10" font-family="Arial">5,817</text>
+</svg>
